@@ -1,0 +1,75 @@
+.slider {
+  width: 100%;
+max-width: 1920px;
+  height: auto;
+  background-color: var(--color-background-dark);
+  font-family: sans-serif;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+
+  .slider1,
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: var(--color-background-darker);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    > div {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    position: absolute;
+    top: 80%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .swiper-button-next {
+    right: 100px !important;
+  }
+
+  .swiper-button-prev {
+    right: 55px !important;
+  }
+
+  &:hover .swiper-button-next,
+  &:hover .swiper-button-prev,
+  .slider1:hover .swiper-button-next,
+  .slider1:hover .swiper-button-prev {
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    transition: width 0.3s ease, height 0.3s ease;
+  }
+
+  .swiper-pagination-bullet-active {
+    width: 15px;
+    height: 5px;
+    background-color: white;
+    border-radius: 15px;
+  }
+}
